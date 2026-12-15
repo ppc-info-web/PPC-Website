@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /admin.html
+Disallow: /Concepts/
+
+Sitemap: https://paperplanecreative.co.za/sitemap.xml
