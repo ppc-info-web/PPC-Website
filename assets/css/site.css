@@ -384,3 +384,25 @@ h1,h2,h3,p,blockquote,figure{margin:0}
 .hero-dark>.hero-fg{position:absolute;inset:0;width:100%;height:100%!important;object-fit:cover;object-position:50% 55%;z-index:3;pointer-events:none;opacity:.95}
 @media (min-width:901px){.hero-dark>.hero-bg,.hero-dark>.hero-fg{transform:translateY(-70px) scale(1.18)}}
 @media (max-width:900px){.hero-dark>.hero-fg{display:none}}
+
+/* Home v4: calm studio hero */
+.site-header.on-light{position:absolute;top:0;left:0;right:0;background:transparent;border-bottom-color:transparent}
+.hero-calm{position:relative;height:100vh;min-height:640px;max-height:1100px;overflow:hidden;background:#d9d9d9;display:flex;flex-direction:column;justify-content:space-between}
+.hero-calm>.hero-bg{position:absolute;inset:0;width:100%;height:100%!important;object-fit:cover;object-position:50% 40%;opacity:1;transform:none;z-index:0}
+.hero-calm>*:not(.hero-bg){position:relative;z-index:1}
+.hero-split{display:flex;justify-content:space-between;align-items:baseline;width:100%;margin-top:28vh;font-size:clamp(64px,10.5vw,168px);line-height:.9;color:var(--charcoal)}
+.hero-split .dot{color:var(--clay)}
+.hero-base{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;width:100%;padding-bottom:48px}
+.hero-base p{max-width:360px;font-size:17px;line-height:1.55;color:var(--charcoal)}
+.home-rail{padding-top:72px;padding-bottom:24px}
+.home-rail .hero-rail-head{color:var(--muted)}
+.home-rail .hero-rail-head .rail-progress{background:rgba(51,51,51,.3)}
+@media (max-width:900px){
+  .hero-calm{height:auto;min-height:0;aspect-ratio:auto;padding-top:96px}
+  .hero-calm>.hero-bg{object-position:50% 30%}
+  .hero-split{margin-top:0;flex-direction:column;align-items:flex-start;gap:0}
+  .hero-split .w2{align-self:flex-end}
+  .hero-base{flex-direction:column;align-items:flex-start;padding-top:46vh}
+  .on-light .nav.open{background:rgba(234,230,223,.96);border-radius:var(--radius);padding-left:16px;padding-right:16px}
+}
+@media (max-width:900px){.hero-base{padding-top:28px;margin-top:58vh;background:var(--cream);max-width:none}}
