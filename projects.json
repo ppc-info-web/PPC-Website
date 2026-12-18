@@ -1,72 +1,39 @@
 [
   {
-    "id": "zigzag-50-year-interviews",
-    "client": "ZIGZAG",
-    "title": "50 Year Interviews",
-    "type": "Documentary",
-    "date": "2025",
-    "description": "A documentary series produced for ZIGZAG, capturing 50 years of stories from the people who shaped South African surf culture.",
-    "thumbnail": "assets/images/thumbnail-zigzag.jpg",
-    "hero": "assets/images/hero-zigzag.jpg",
-    "youtube": "iQGk5I70z1I",
-    "tags": ["video", "documentary"]
-  },
-  {
-    "id": "hamediehs-ark-of-hope",
-    "client": "Hamediehs",
-    "title": "Ark of Hope",
-    "type": "Documentary",
-    "date": "August 2025",
-    "description": "A short documentary exploring how a 130-year-old Cape Flats rugby club transforms young lives through brotherhood, discipline, and hope.",
-    "thumbnail": "assets/images/thumbnail-hamediehs.jpg",
-    "hero": "assets/images/hero-hamediehs.jpg",
-    "youtube": "MnsKRn7FGx0",
-    "tags": ["video", "documentary"]
+    "id": "toysrus-reggies-rush",
+    "client": "Toys R Us",
+    "title": "Reggie’s Rush",
+    "type": "Campaign",
+    "date": "July 2026",
+    "description": "The Reggie’s Rush trolley dash is back: a national campaign that gave five families the run of the store, hosted by Styles Mbatha.",
+    "thumbnail": "assets/images/thumbnail-toysrus.jpg",
+    "hero": "assets/images/hero-toysrus.jpg",
+    "link": "https://www.instagram.com/p/Da7wPgXt3Ai/",
+    "tags": [
+      "campaign"
+    ]
   },
   {
     "id": "pam-golding-property-showcase",
     "client": "Pam Golding",
     "title": "Property Showcase",
-    "type": "Corporate",
+    "type": "Brand film",
     "date": "March 2026",
-    "description": "Part of a series of videos Paper Plane Creative provides for long-standing client, Pam Golding. A collaboration with the amazing Carol Reynolds as she guides viewers through some incredible properties within the Umhlanga/Umdloti area.",
+    "description": "Carol Reynolds walks viewers through homes in Umhlanga and Umdloti, part of a long-running series.",
     "thumbnail": "assets/images/thumbnail-pam.jpg",
     "hero": "assets/images/hero-pam.jpg",
     "youtube": "Kpd0mIg05dU",
-    "tags": ["corporate", "video"]
-  },
-  {
-    "id": "khanyisa-hope",
-    "client": "Khanyisa Developmental Centre",
-    "title": "Hope",
-    "type": "Documentary",
-    "date": "June 2025",
-    "description": "A hero film for Khanyisa  -  an organisation that gives families with children of differing ability a place to belong. We spent time with the incredible people who make it what it is, and let their stories do the talking.",
-    "thumbnail": "assets/images/thumbnail-khanyisa.jpg",
-    "hero": "assets/images/hero-khanyisa.jpg",
-    "youtube": "qb1k_ilkDqk",
-    "tags": ["video", "documentary", "corporate"]
-  },
-  {
-    "id": "saint-summer-campaign",
-    "client": "Saint & Summer",
-    "title": "Try Something New Today Campaign",
-    "type": "Campaign",
-    "date": "June 2024",
-    "description": "A social campaign for Saint & Summer built around one simple idea: \"Try Something New Today.\" An expression of a creative soul finding genuine happiness through making things.",
-    "thumbnail": "assets/images/thumbnail-saint.jpg",
-    "hero": "assets/images/hero-saint.jpg",
-    "youtube": "QRlYIU9wdeo",
-    "portrait": true,
-    "tags": ["video", "brand", "campaign"]
+    "tags": [
+      "brand"
+    ]
   },
   {
     "id": "kingsley-heath-confidence",
     "client": "Kingsley Heath",
-    "title": "Confidence Campaign",
+    "title": "Confidence",
     "type": "Photography",
     "date": "March 2026",
-    "description": "A showcase of stills from the Confidence shoot for Kingsley Heath  -  speaking to the inner confidence the brand carries and the people who embody it.",
+    "description": "Stills about the quiet confidence the brand carries, and the people who wear it.",
     "thumbnail": "assets/images/thumbnail-kingsley.jpg",
     "hero": "assets/images/hero-kingsley.jpg",
     "gallery": [
@@ -85,39 +52,88 @@
       "assets/images/kingsley-13.jpg",
       "assets/images/kingsley-14.jpg"
     ],
-    "tags": ["photography", "campaign", "brand"]
+    "tags": [
+      "photography"
+    ]
   },
   {
     "id": "coca-cola-all-hands-campaign",
     "client": "Coca-Cola",
-    "title": "All-Hands Campaign",
+    "title": "All-Hands",
     "type": "Campaign",
     "date": "September 2025",
-    "description": "Some work we did for Coca-Cola ahead of their All-Hands Conference that was hosted in Cape Town during November 2025. Whilst we are unable to share any work from the final asset, here are some shots not included in the edit.",
+    "description": "Work for Coca-Cola’s All-Hands conference in Cape Town. The final film stays private; these frames did not make the edit.",
     "thumbnail": "assets/images/thumbnail-coke.jpg",
     "hero": "assets/images/hero-coke.jpg",
     "youtube": "cDcVrLVFbkI",
-    "tags": ["video", "campaign", "brand"]
+    "tags": [
+      "campaign"
+    ]
   },
   {
-    "id": "andrew-sutton-seeing-sound",
-    "client": "Andrew Sutton",
-    "title": "Seeing Sound.",
-    "type": "Music Video",
+    "id": "hamediehs-ark-of-hope",
+    "client": "Hamediehs",
+    "title": "Ark of Hope",
+    "type": "Documentary",
     "date": "August 2025",
-    "description": "Seeing Sound is a new original series by Paper Plane Creative that dives into the heart of music creation. Each episode features intimate conversations with artists and their producers as they unpack the journey behind a single track  -  followed by a stripped-back acoustic performance that brings the story to life. This is where visual meets sound, and storytelling takes centre stage. This first episode's guest interviews Andrew Sutton and his producer Dale James Young over their song 'Rosie'.",
-    "thumbnail": "assets/images/thumbnail-sound.jpg",
-    "hero": "assets/images/hero-sound.jpg",
-    "youtube": "2IXuKYEpqHY",
-    "tags": ["video", "music"]
+    "description": "How a 130-year-old Cape Flats rugby club changes young lives through brotherhood, discipline and hope.",
+    "thumbnail": "assets/images/thumbnail-hamediehs.jpg",
+    "hero": "assets/images/hero-hamediehs.jpg",
+    "youtube": "MnsKRn7FGx0",
+    "tags": [
+      "documentary"
+    ]
+  },
+  {
+    "id": "khanyisa-hope",
+    "client": "Khanyisa Developmental Centre",
+    "title": "Hope",
+    "type": "Documentary",
+    "date": "June 2025",
+    "description": "A hero film for a centre where families with children of differing ability belong.",
+    "thumbnail": "assets/images/thumbnail-khanyisa.jpg",
+    "hero": "assets/images/hero-khanyisa.jpg",
+    "youtube": "qb1k_ilkDqk",
+    "tags": [
+      "documentary"
+    ]
+  },
+  {
+    "id": "zigzag-50-year-interviews",
+    "client": "ZIGZAG",
+    "title": "50 Year Interviews",
+    "type": "Documentary series",
+    "date": "2025",
+    "description": "Fifty years of South African surf culture, told by the people who shaped it.",
+    "thumbnail": "assets/images/thumbnail-zigzag.jpg",
+    "hero": "assets/images/hero-zigzag.jpg",
+    "youtube": "iQGk5I70z1I",
+    "tags": [
+      "documentary"
+    ]
+  },
+  {
+    "id": "saint-summer-campaign",
+    "client": "Saint & Summer",
+    "title": "Try Something New Today",
+    "type": "Campaign",
+    "date": "June 2024",
+    "description": "One simple idea: a creative soul finding real happiness through making things.",
+    "thumbnail": "assets/images/thumbnail-saint.jpg",
+    "hero": "assets/images/hero-saint.jpg",
+    "youtube": "QRlYIU9wdeo",
+    "portrait": true,
+    "tags": [
+      "campaign"
+    ]
   },
   {
     "id": "gateway-unity-performing-arts-father-s-day-campaign",
-    "client": "Gateway/Unity Performing Arts",
-    "title": "Father's Day Campaign",
+    "client": "Gateway / Unity Performing Arts",
+    "title": "Father’s Day",
     "type": "Photography",
     "date": "June 2024",
-    "description": "This was an in-studio shoot that we did in collaboration with Gateway and Unity Performing Arts ahead of their Father's Day feature. The incredible Styles Mbatha modelled looks from Kingsley Heath, Mango and Cape Union Mart in an editorial style shoot.",
+    "description": "An editorial studio shoot with Styles Mbatha in looks from Kingsley Heath, Mango and Cape Union Mart.",
     "thumbnail": "assets/images/thumbnail-styles.jpg",
     "hero": "assets/images/hero-styles.jpg",
     "gallery": [
@@ -126,6 +142,8 @@
       "assets/images/styles-3.jpg",
       "assets/images/styles-4.jpg"
     ],
-    "tags": ["photography", "corporate", "brand"]
+    "tags": [
+      "photography"
+    ]
   }
 ]
