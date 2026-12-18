@@ -378,3 +378,9 @@ h1,h2,h3,p,blockquote,figure{margin:0}
 .hero-dark .rail-card img{aspect-ratio:4/3;height:100%}
 .hero-dark>.wrap{width:100%}
 .hero-bg{object-position:50% 55%;opacity:.55}
+/* v3: lighter photo, paddlers cut out and layered in front of the headline */
+.hero-bg{opacity:.78}
+.hero-dark::before{background:linear-gradient(to bottom,rgba(26,26,26,.45) 0%,rgba(26,26,26,.05) 30%,rgba(26,26,26,.25) 62%,rgba(26,26,26,.9) 100%)}
+.hero-dark>.hero-fg{position:absolute;inset:0;width:100%;height:100%!important;object-fit:cover;object-position:50% 55%;z-index:3;pointer-events:none;opacity:.95}
+@media (min-width:901px){.hero-dark>.hero-bg,.hero-dark>.hero-fg{transform:translateY(-70px) scale(1.18)}}
+@media (max-width:900px){.hero-dark>.hero-fg{display:none}}
