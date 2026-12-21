@@ -427,3 +427,18 @@ h1,h2,h3,p,blockquote,figure{margin:0}
 .reel-more{display:inline-block;margin-top:28px;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;text-decoration:none}
 @media (max-width:900px){.reel{padding-top:80px;padding-bottom:80px}.reel h2{font-size:56px;margin-bottom:32px}.reel-frame{padding:12px}}
 @media (max-width:600px){.reel h2{font-size:44px}.reel .play{width:72px;height:72px}}
+/* Back-to-top paper plane (21 Dec, replaces the scroll flight path) */
+.flight{display:none}
+.totop{position:fixed;right:28px;bottom:28px;z-index:40;width:60px;height:60px;border-radius:999px;border:0;background:var(--charcoal);cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0;opacity:0;transform:translateY(16px);pointer-events:none;transition:opacity 300ms,transform 300ms,background-color 200ms;box-shadow:0 6px 18px rgba(0,0,0,.18)}
+.totop.show{opacity:1;transform:none;pointer-events:auto}
+.totop:hover{background:var(--teal)}
+.totop svg{width:34px;height:24px;overflow:visible;transition:transform 300ms cubic-bezier(.2,.8,.2,1)}
+.totop:hover svg{transform:translate(2px,-3px)}
+.totop.launch svg{animation:ppcLaunch 1000ms cubic-bezier(.5,0,.3,1) both}
+@keyframes ppcLaunch{0%{transform:none;opacity:1}45%{transform:translate(40px,-90px) rotate(-12deg) scale(.8);opacity:0}55%{transform:translate(-30px,40px);opacity:0}100%{transform:none;opacity:1}}
+@media (max-width:600px){.totop{right:16px;bottom:16px;width:52px;height:52px}}
+@media (prefers-reduced-motion:reduce){.totop,.totop svg{transition:none}.totop.launch svg{animation:none}}
+.totop svg{width:38px;height:28px}
+.totop{width:44px;height:44px;right:24px;bottom:24px}
+.totop svg{width:26px;height:19px}
+@media (max-width:600px){.totop{width:40px;height:40px;right:14px;bottom:14px}.totop svg{width:24px;height:17px}}
