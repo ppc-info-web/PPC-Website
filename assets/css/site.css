@@ -413,3 +413,7 @@ h1,h2,h3,p,blockquote,figure{margin:0}
 @media (max-width:900px){.hero-split{flex-direction:column;align-items:center;margin-top:0}.hero-split .w2{align-self:center}}
 .hero-split .dot{color:var(--teal)}
 @media (max-width:900px){.hero-calm>.hero-bg{object-position:56% 30%}.hero-base{margin-top:50vh}}
+/* optical centring: the full stop hangs outside the centred words */
+.hero-split .w2{position:relative}
+.hero-split .dot{position:absolute;left:100%;bottom:0}
+@media (max-width:900px){.hero-calm>.hero-bg{transform:translateY(-10.5vh)}}
