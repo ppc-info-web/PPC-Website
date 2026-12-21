@@ -475,3 +475,29 @@ h1,h2,h3,p,blockquote,figure{margin:0}
 .hero-flight .hf-title .teal{color:var(--teal,#51a6a7)}
 .hero-flight p{font-size:18px;line-height:1.5;max-width:440px;margin:0}
 @media (max-width:600px){.hero-flight p{font-size:16px}.hero-flight .hf-title{font-size:clamp(60px,19vw,110px)}}
+/* Mobile pass (21 Dec) */
+@media (max-width:600px){
+  .hero-flight{height:78svh;min-height:540px}
+  .home-rail{margin-top:8px}
+  .step{padding:22px 22px 24px;gap:14px}
+  .step .n{font-size:40px}
+  .step h3{font-size:30px;margin-bottom:6px}
+  .steps{gap:10px}
+  .site-footer .mail{font-size:clamp(20px,6.4vw,29px);white-space:nowrap;overflow-wrap:normal}
+  .foot-links{display:flex;flex-wrap:wrap;column-gap:22px;row-gap:0}
+  .foot-links a{display:inline-block;padding:11px 0}
+  .reel-more{padding:14px 0;margin-top:14px}
+  .proj-foot{padding-top:40px;padding-bottom:48px}
+}
+@media (max-width:600px){
+  .site-footer .mail{padding:10px 0}
+  .proj-foot .next,.brand{display:inline-block;padding:10px 0}
+  .proj-foot .credits{width:100%}
+}
+@media (max-width:600px){
+  .hero-flight{height:600px;min-height:0}
+  .home-rail{margin-top:0;padding-top:24px}
+  .proj-film{padding-bottom:24px}
+  .proj-foot{padding-top:24px}
+}
+@media (max-width:600px){.hero-flight{height:540px}}
