@@ -417,3 +417,13 @@ h1,h2,h3,p,blockquote,figure{margin:0}
 .hero-split .w2{position:relative}
 .hero-split .dot{position:absolute;left:100%;bottom:0}
 @media (max-width:900px){.hero-calm>.hero-bg{transform:translateY(-10.5vh)}}
+/* Home: "See what we mean" reel (replaces featured story, 21 Dec) */
+.reel{padding-top:120px;padding-bottom:120px;text-align:center}
+.reel h2{font-size:96px;margin:16px 0 48px}
+.reel h2 .teal{color:var(--teal)}
+.reel-frame{border-radius:var(--radius);padding:22px;max-width:1100px;margin:0 auto}
+.reel-frame .film{border-radius:8px}
+.reel-frame .film img{opacity:.85}
+.reel-more{display:inline-block;margin-top:28px;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;text-decoration:none}
+@media (max-width:900px){.reel{padding-top:80px;padding-bottom:80px}.reel h2{font-size:56px;margin-bottom:32px}.reel-frame{padding:12px}}
+@media (max-width:600px){.reel h2{font-size:44px}.reel .play{width:72px;height:72px}}
