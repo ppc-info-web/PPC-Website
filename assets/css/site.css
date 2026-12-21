@@ -406,3 +406,8 @@ h1,h2,h3,p,blockquote,figure{margin:0}
   .on-light .nav.open{background:rgba(234,230,223,.96);border-radius:var(--radius);padding-left:16px;padding-right:16px}
 }
 @media (max-width:900px){.hero-base{padding-top:28px;margin-top:58vh;background:var(--cream);max-width:none}}
+/* v5 (21 Dec): headline centred above the head, charcoal + teal */
+.hero-split{flex-direction:row;justify-content:center;gap:.22em;margin-top:21vh;text-align:center}
+.hero-calm>.hero-bg{object-position:50% 30%}
+.hero-split .w1{color:var(--charcoal)}.hero-split .w2{color:var(--teal)}.hero-split .dot{color:var(--clay)}
+@media (max-width:900px){.hero-split{flex-direction:column;align-items:center;margin-top:0}.hero-split .w2{align-self:center}}
