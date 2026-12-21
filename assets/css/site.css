@@ -412,3 +412,4 @@ h1,h2,h3,p,blockquote,figure{margin:0}
 .hero-split .w1{color:var(--charcoal)}.hero-split .w2{color:var(--teal)}.hero-split .dot{color:var(--clay)}
 @media (max-width:900px){.hero-split{flex-direction:column;align-items:center;margin-top:0}.hero-split .w2{align-self:center}}
 .hero-split .dot{color:var(--teal)}
+@media (max-width:900px){.hero-calm>.hero-bg{object-position:56% 30%}.hero-base{margin-top:50vh}}
